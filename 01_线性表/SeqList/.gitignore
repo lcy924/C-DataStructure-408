@@ -1,0 +1,22 @@
+# Visual Studio 临时文件
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+
+# 编译产物（Debug/Release 文件夹）
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+
+# 其他临时文件
+*.tmp
+*.cache
