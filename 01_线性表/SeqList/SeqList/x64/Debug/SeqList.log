@@ -1,0 +1,5 @@
+﻿  SeqList.c
+  test.c
+D:\数据结构\C-DataStructure-408\01_线性表\SeqList\SeqList.c(121,36): warning C4028: 形参 2 与声明不一致
+  正在生成代码...
+  SeqList.vcxproj -> D:\数据结构\C-DataStructure-408\01_线性表\SeqList\x64\Debug\SeqList.exe
