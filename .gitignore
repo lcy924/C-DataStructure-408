@@ -1,55 +1,22 @@
-# Prerequisites
-*.d
+# Visual Studio 临时文件
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
+# 编译产物（Debug/Release 文件夹）
+x64/
+Debug/
+Release/
 *.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
+*.obj
 *.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+# 其他临时文件
+*.tmp
+*.cache
